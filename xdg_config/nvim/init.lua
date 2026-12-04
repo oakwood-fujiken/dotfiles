@@ -119,6 +119,7 @@ require("lazy").setup({
   { "nvim-lualine/lualine.nvim", dependencies = { "nvim-tree/nvim-web-devicons" }, opts = {} },
   {
     "nvim-treesitter/nvim-treesitter",
+    branch = "master", -- 既定ブランチの main は書き直し版で nvim-treesitter.configs が無い (この設定は master 前提)
     event = "BufRead",
     build = ":TSUpdate",
     main = "nvim-treesitter.configs",
@@ -226,6 +227,7 @@ require("lazy").setup({
   { "neovim/nvim-lspconfig", version = legacy_nvim and "^1.0.0" or nil },
   {
     "nvim-treesitter/nvim-treesitter",
+    branch = "master",
     event = "BufRead",
     build = ":TSUpdate",
     main = "nvim-treesitter.configs",
