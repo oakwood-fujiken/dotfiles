@@ -94,7 +94,6 @@ require("lazy").setup({
       },
     }
   },
-  { "github/copilot.vim", event = "BufRead" },
   {
     "folke/flash.nvim",
     keys = {
